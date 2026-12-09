@@ -78,13 +78,6 @@ I enjoy solving complex problems, experimenting with emerging technologies, and 
   />
 </p>
 
-<p align="center">
-  <img
-    src="https://streak-stats.vercel.app/?user=sidharthmalik&theme=github-dark-blue&hide_border=true"
-    width="50%"
-    alt="GitHub Contribution Streak"
-  />
-</p>
 
 <p align="center">
   <img
