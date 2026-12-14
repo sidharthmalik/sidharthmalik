@@ -6,7 +6,9 @@ Right now: Neural networks, RAG systems, AI agents, and ways to evaluate whether
 
 Everything else on this page is proof I'm still experimenting.
 
-**Areas of Interest:** Machine Learning, Deep Learning, LLMs, RAG, AI Agents, Data Engineering, and Applied AI Research.
+
+**Areas of Interest:** 
+Machine Learning, Deep Learning, LLMs, RAG, AI Agents, Data Engineering, and Applied AI Research.
 
 I enjoy solving complex problems, experimenting with emerging technologies, and turning research concepts into practical applications.
 
