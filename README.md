@@ -77,16 +77,12 @@ I enjoy solving complex problems, experimenting with emerging technologies, and 
 <p align="center">
   <img
     src="https://github-stats-extended.vercel.app/api?username=sidharthmalik&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true"
-    width="50%"
+    width="49%"
     alt="GitHub Statistics"
   />
-</p>
-
-
-<p align="center">
   <img
     src="https://github-stats-extended.vercel.app/api/top-langs/?username=sidharthmalik&layout=compact&theme=github_dark&hide_border=true"
-    width="50%"
+    width="49%"
     alt="Most Used Languages"
   />
 </p>
