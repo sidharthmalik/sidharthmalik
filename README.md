@@ -1,12 +1,10 @@
 ## 🌠 About Me
 
-I'm a Data Science professional focused on building intelligent applications, data-driven systems, and AI-powered automation tools.
+Data scientist. I spend my time teaching machines to understand data, then checking whether they actually did.
 
-- 🔬 **Research:** Exploring Large Language Models (LLMs), Text-to-SQL, automated Exploratory Data Analysis, and AI evaluation methodologies.
-- 🧠 **AI & Machine Learning:** Developing ML/DL applications, experimenting with RAG architectures, and exploring practical AI engineering.
-- ⚙️ **Engineering:** Building Python-based automation systems, scalable backends, and end-to-end data applications.
-- 📊 **Data Science:** Transforming raw data into actionable insights through statistical analysis, machine learning, and visualization.
-- 🌍 **Open Source:** Building practical projects and contributing to open-source AI/ML and data science ecosystems.
+Right now: Neural networks, RAG systems, AI agents, and ways to evaluate whether any of it works.
+
+Everything else on this page is proof I'm still experimenting.
 
 **Areas of Interest:** Machine Learning, Deep Learning, LLMs, RAG, AI Agents, Data Engineering, and Applied AI Research.
 
