@@ -67,6 +67,10 @@ I enjoy solving complex problems, experimenting with emerging technologies, and 
 ![NVIDIA](https://img.shields.io/badge/NVIDIA-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
 
 
+<p align="center">
+  <img src="./assets/dna.svg" alt="Matrix DNA helix" width="100%" />
+</p>
+
 
 <h2 align="center">📊 GitHub Statistics</h2>
 
